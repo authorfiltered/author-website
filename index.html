@@ -139,6 +139,11 @@
   .foot-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:10px}
   .foot-nav a{display:inline-flex;align-items:center;height:32px;padding:0 16px;border:1.5px solid #ddd5c0;border-radius:999px;background:#fff;color:#33475e;text-decoration:none;font-weight:700;font-size:.82rem;box-shadow:0 2px 6px rgba(20,30,45,.07)}
   .foot-nav a:hover{border-color:#a07d10}
+
+  /* v3.3 — force equal-height cards; capsule block fills and packs to the bottom */
+  .book-grid{grid-auto-rows:1fr;align-items:stretch}
+  .book{height:100%}
+  .buy{flex:1 0 auto;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-end;align-items:flex-end}
 </style>
 </head>
 <body>
