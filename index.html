@@ -145,6 +145,113 @@
   .book{height:100%}
   .buy{flex:1 0 auto;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-end;align-items:flex-end}
 </style>
+
+<style>
+/* ============================================================
+   v4.0 — NEON PULSE skin (Option D, author's pick 2026-12-14)
+   Skin only: colors, glass, glow, motion. Structure, tags,
+   stickers, capsules (38px), filters and links are unchanged.
+   ============================================================ */
+:root{
+  color-scheme:dark;
+  --bg:#070b16; --bg-deep:#05070f;
+  --surface:rgba(255,255,255,.045); --surface-2:rgba(255,255,255,.07);
+  --ink:#eef1ff; --ink-2:#c6cdea; --muted:#9aa7c7;
+  --line:rgba(148,163,255,.16); --line-strong:rgba(148,163,255,.34);
+  --accent:#38bdf8; --accent-ink:#7dd3fc;
+  --accent-soft:rgba(56,189,248,.12);
+  --teal:#2dd4bf; --teal-soft:rgba(45,212,191,.12);
+  --gold:#e8c96a;
+  --nav-bg:rgba(7,11,22,.82);
+  --shadow:0 2px 6px rgba(0,0,0,.45),0 14px 34px rgba(0,0,0,.4);
+  --shadow-lg:0 4px 10px rgba(0,0,0,.5),0 26px 54px rgba(0,0,0,.55);
+}
+body{
+  color:var(--ink);
+  background:
+    radial-gradient(900px 480px at 12% -6%, rgba(139,92,246,.28), transparent 60%),
+    radial-gradient(820px 460px at 88% -4%, rgba(34,211,238,.20), transparent 60%),
+    radial-gradient(1100px 700px at 50% 115%, rgba(232,201,106,.10), transparent 60%),
+    linear-gradient(180deg,#070b16 0%,#05070f 100%);
+  background-attachment:fixed;
+}
+::selection{background:rgba(56,189,248,.4)}
+header.site{background:var(--nav-bg);border-bottom:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.brand{color:var(--ink)}
+nav a{color:var(--ink-2)}
+nav a:hover{color:#7dd3fc;text-decoration:none;text-shadow:0 0 12px rgba(56,189,248,.65)}
+.hero .kicker{color:#22d3ee;letter-spacing:.24em}
+.hero h1{
+  background:linear-gradient(92deg,#ffffff 5%,#a5f3fc 38%,#c4b5fd 72%,#f0c75e 105%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+  filter:drop-shadow(0 0 22px rgba(139,92,246,.35));
+}
+.hero .tag{color:var(--gold)}
+.hero p.lede{color:var(--muted)}
+.btn-dark{background:linear-gradient(92deg,#7c3aed,#0284c7);color:#fff;box-shadow:0 0 0 1px rgba(165,243,252,.35),0 8px 26px rgba(124,58,237,.45)}
+.btn-dark:hover{box-shadow:0 0 0 1px rgba(165,243,252,.7),0 10px 32px rgba(56,189,248,.5)}
+.btn-line{border:1px solid var(--line-strong);color:var(--ink);background:rgba(255,255,255,.03);backdrop-filter:blur(6px)}
+.btn-line:hover{border-color:#22d3ee;color:#a5f3fc}
+.section-head h2{color:var(--ink)}
+.section-head p{color:var(--muted)}
+.chip{border:1px solid var(--line-strong);background:rgba(255,255,255,.04);color:var(--ink-2);backdrop-filter:blur(6px);transition:all .18s ease}
+.chip:hover{border-color:#22d3ee;color:#a5f3fc;box-shadow:0 0 14px rgba(34,211,238,.35)}
+.chip.on{background:linear-gradient(92deg,#7c3aed,#0284c7);color:#fff;border-color:transparent;box-shadow:0 6px 20px rgba(124,58,237,.5)}
+.series-head{border-bottom:1px solid var(--line)}
+.series-head h3{color:var(--ink)}
+.series-count{color:var(--muted)}
+.series-desc{color:var(--muted)}
+.book{
+  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+  border-radius:16px;padding:14px;overflow:hidden;
+  box-shadow:inset 0 0 0 1px rgba(148,163,255,.14),0 10px 26px rgba(0,0,0,.35);
+  transition:transform .22s ease, box-shadow .22s ease;
+}
+.book:hover{
+  transform:translateY(-5px);
+  box-shadow:inset 0 0 0 1px rgba(103,232,249,.45),0 18px 40px rgba(0,0,0,.5),0 0 26px rgba(56,189,248,.22);
+}
+.book h4{color:var(--ink)}
+.book .where{color:var(--muted)}
+.book .stores a{color:#f0c75e}
+.coverlink img{border-radius:10px;box-shadow:0 10px 26px rgba(0,0,0,.55),0 0 0 1px rgba(148,163,255,.12)}
+.coverlink:hover img{transform:translateY(-4px);box-shadow:0 16px 34px rgba(0,0,0,.6),0 0 22px rgba(139,92,246,.35)}
+.sticker{box-shadow:0 4px 14px rgba(0,0,0,.5),0 0 14px rgba(255,210,63,.45)}
+.sticker.soon{background:#0b1530;color:#f3e9d2;box-shadow:0 4px 14px rgba(0,0,0,.5),0 0 14px rgba(56,189,248,.35)}
+.bb{box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.bb.amz{background:#0d1526;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.5),inset 0 0 0 1px rgba(125,211,252,.4)}
+.bb.amz:hover{background:#16233f;box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 16px rgba(56,189,248,.4),inset 0 0 0 1px rgba(125,211,252,.7)}
+.bb.bn{background:#14532d;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.5),inset 0 0 0 1px rgba(134,239,172,.35)}
+.bb.bn:hover{background:#1a6b3a;box-shadow:0 6px 18px rgba(0,0,0,.55),0 0 16px rgba(74,222,128,.35),inset 0 0 0 1px rgba(134,239,172,.6)}
+.bb.arc{background:linear-gradient(92deg,#b07d1e,#e8c96a);color:#241a02;box-shadow:0 4px 14px rgba(0,0,0,.5),0 0 14px rgba(232,201,106,.4)}
+.bb.arc:hover{background:linear-gradient(92deg,#c08f24,#f0d47e)}
+.buy a{border:1px solid var(--line-strong);color:var(--accent-ink);background:rgba(255,255,255,.03)}
+.buy a:hover{border-color:#22d3ee;color:#a5f3fc;box-shadow:0 0 12px rgba(34,211,238,.3)}
+.author{background:var(--surface);border:1px solid var(--line);border-radius:14px;backdrop-filter:blur(8px)}
+.author h3{color:var(--ink)}
+.author>p{color:var(--muted)}
+.abooks li{border-top:1px solid var(--line)}
+.abooks .t .s{color:var(--muted)}
+.link-card{background:var(--surface);border:1.5px solid var(--line);border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.35);backdrop-filter:blur(8px)}
+.link-card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 18px rgba(139,92,246,.3);border-color:rgba(167,139,250,.55)}
+.link-card .lc-label{color:#22d3ee}
+.link-card .lc-title{color:var(--ink)}
+.link-card p{color:var(--muted)}
+.link-card .lc-go{border:1.5px solid rgba(232,201,106,.6);color:var(--gold)}
+.contact-band{border:1.5px solid var(--line);background:var(--surface);border-radius:16px;box-shadow:0 10px 26px rgba(0,0,0,.4);backdrop-filter:blur(8px)}
+.contact-band h2{color:var(--ink)}
+.contact-mail{background:linear-gradient(92deg,#7c3aed,#0284c7);box-shadow:0 8px 24px rgba(124,58,237,.45)}
+.contact-mail:hover{background:linear-gradient(92deg,#8b5cf6,#0ea5e9)}
+.foot-nav a{border:1.5px solid var(--line-strong);background:rgba(255,255,255,.04);color:var(--ink-2)}
+.foot-nav a:hover{border-color:#22d3ee;color:#a5f3fc;box-shadow:0 0 12px rgba(34,211,238,.3)}
+footer{color:var(--muted);border-top:1px solid var(--line)}
+a:focus-visible,button:focus-visible{outline:2px solid #22d3ee;outline-offset:2px}
+@media (prefers-reduced-motion: reduce){
+  .book,.coverlink img,.link-card{transition:none}
+  .book:hover,.coverlink:hover img,.link-card:hover{transform:none}
+}
+</style>
 </head>
 <body>
 <header class="site"><div class="wrap navrow">
